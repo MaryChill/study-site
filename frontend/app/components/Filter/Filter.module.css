@@ -1,0 +1,68 @@
+.filter {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--xs-size);
+}
+
+.button {
+  background-color: transparent;
+  position: relative;
+  overflow: visible;
+  display: flex;
+  &:after {
+    content: '';
+    display: block;
+    border-bottom: 2px solid var(--primapy-color);
+    position: absolute;
+    height: 15px;
+    width: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transition: width 0.3s ease-in-out;
+  }
+  &:hover {
+    &:after {
+      width: 100%;
+    }
+  }
+}
+
+.buttonActive {
+  &:after {
+    animation: underlineToArrow 0.5s linear forwards;
+  }
+  &:before {
+    content: url('/icons/arrow.svg');
+    position: absolute;
+    width: 50px;
+    bottom: -13px;
+    left: 100%;
+    opacity: 0;
+    animation: appearanceArrow 0.2s ease-in-out forwards 0.3s;
+  }
+}
+
+@keyframes underlineToArrow {
+  0% {
+    width: 100%;
+    left: 0;
+  }
+  50% {
+    width: calc(100% + 50px);
+    left: 0;
+  }
+  100% {
+    width: 50px;
+    left: 100%;
+  }
+}
+@keyframes appearanceArrow {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

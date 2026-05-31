@@ -1,0 +1,37 @@
+'use client';
+import React, { useMemo, useState } from 'react';
+import Link from 'next/link';
+import stylesTypography from '@/styles/typography.module.css';
+import clsx from 'clsx';
+import styles from './Topic.module.css';
+
+const Topic: React.FC = ({ items }: string[]) => {
+  const [search, setSearch] = useState('');
+
+  const sortedArticles = useMemo(() => {
+    return items.filter((el) =>
+      el.toLowerCase().includes(search.toLowerCase()),
+    );
+  }, [search, items]);
+
+  return (
+    <div className={styles.topic}>
+      <input
+        className={stylesTypography.input}
+        onChange={(e) => setSearch(e.target.value)}
+        value={search}
+      />
+      <div className={styles.wrapper}>
+        {sortedArticles.map((el) => (
+          <Link href={el.toLowerCase()} key={el} className={styles.topicItem}>
+            <span className={clsx(stylesTypography.subtitle, styles.subtitle)}>
+              {el}
+            </span>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Topic;

@@ -1,0 +1,48 @@
+.subtitle {
+  font-size: var(--font-size-s);
+  line-height: var(--line-height-s);
+  font-weight: bold;
+}
+
+.title {
+  font-family: adlamDisplay;
+  font-size: var(--font-size-m);
+  line-height: var(--line-height-m);
+  font-weight: bold;
+}
+.titleFooter {
+  font-family: adlamDisplay;
+  font-size: var(--font-size-l);
+  line-height: var(--line-height-l);
+  font-weight: bold;
+  color: var(--paper-color);
+}
+.accentText {
+  font-family: adlamDisplay;
+  font-size: var(--font-size-s);
+  line-height: var(--line-height-s);
+  font-weight: normal;
+  color: var(--primapy-color);
+}
+
+.input {
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-xs);
+  padding: var(--xs-size) var(--m-size);
+  border-radius: var(--xs-size);
+  border: 2px solid var(--secondary-color);
+  background-color: var(--paper-color);
+  width: 100%;
+  box-sizing: border-box;
+  background-image: url('/icons/search.svg');
+  background-size: 24px;
+  background-repeat: no-repeat;
+  background-position: 99% center;
+
+  &:focus,
+  &:active,
+  &:focus-visible {
+    border-color: var(--primapy-color);
+    outline: none;
+  }
+}

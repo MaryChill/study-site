@@ -1,0 +1,9 @@
+.collection {
+  margin-top: var(--xl-size);
+  margin-bottom: var(--xl-size);
+  height: 535px;
+  display: grid;
+  grid-template-columns: 250px auto;
+  gap: var(--l-size);
+  overflow: hidden;
+}

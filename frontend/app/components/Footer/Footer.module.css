@@ -1,0 +1,10 @@
+.footer {
+  background-color: var(--primapy-color);
+  padding-block: var(--m-size);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--xs-size);
+}

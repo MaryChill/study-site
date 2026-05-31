@@ -1,0 +1,64 @@
+.nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.logoIcon {
+  animation: rotate 3.5s linear infinite;
+  animation-play-state: paused;
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--xs-size);
+  color: var(--primapy-color);
+
+  &:hover {
+    .logoIcon {
+      animation-play-state: running;
+    }
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: row;
+  gap: var(--m-size);
+}
+
+.listItem {
+  position: relative;
+  overflow: visible;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:after {
+    content: '';
+    display: block;
+    position: absolute;
+    height: 2px;
+    width: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--primapy-color);
+    transition: width 0.3s ease-in-out;
+  }
+  &:hover {
+    &:after {
+      width: 100%;
+    }
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

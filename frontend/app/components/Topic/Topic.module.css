@@ -1,0 +1,32 @@
+.topic {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--m-size);
+}
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: auto;
+  gap: var(--s-size);
+}
+.topicItem {
+  color: var(--primapy-color);
+  background-color: var(--white-color);
+  border-radius: var(--s-size);
+  padding: var(--m-size);
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  top: 0;
+  transition: top 0.2s linear;
+
+  &:hover {
+    top: -4px;
+  }
+}
+.subtitle {
+  margin-bottom: var(--xs-size);
+  text-align: center;
+}

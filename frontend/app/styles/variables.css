@@ -1,0 +1,23 @@
+:root {
+  /*typography*/
+  --font-size-xs: 16px;
+  --font-size-s: 20px;
+  --font-size-m: 32px;
+  --font-size-l: 48px;
+  --line-height-xs: 24px;
+  --line-height-s: 28px;
+  --line-height-m: 44px;
+  --line-height-l: 56px;
+  /*colors*/
+  --primapy-color: #040827;
+  --paper-color: #e8e7e1;
+  --white-color: #f3f3f3;
+  /*--black-color: #1c1c1c;*/
+  --secondary-color: #737689;
+  /*sizes*/
+  --xs-size: 6px;
+  --s-size: 14px;
+  --m-size: 24px;
+  --l-size: 48px;
+  --xl-size: 120px;
+}

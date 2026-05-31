@@ -1,0 +1,50 @@
+@font-face {
+  font-family: OpenSans;
+  font-style: normal;
+  font-weight: 300;
+  src:
+    local('OpenSans'),
+    url('/fonts/OpenSans/OpenSans-Light.woff') format('woff');
+}
+@font-face {
+  font-family: OpenSans;
+  font-style: normal;
+  font-weight: 400;
+  src:
+    local('OpenSans-Regular'),
+    url('/fonts/OpenSans/OpenSans-Regular.woff') format('woff');
+}
+@font-face {
+  font-family: OpenSans;
+  font-style: normal;
+  font-weight: 600;
+  src:
+    local('OpenSans-SemiBold'),
+    url('/fonts/OpenSans/OpenSans-SemiBold.woff') format('woff');
+}
+@font-face {
+  font-family: OpenSans;
+  font-style: normal;
+  font-weight: 700;
+  src:
+    local('OpenSans-Bold'),
+    url('/fonts/OpenSans/OpenSans-Bold.woff') format('woff');
+}
+@font-face {
+  font-family: OpenSans;
+  font-style: normal;
+  font-weight: 800;
+  src:
+    local('OpenSans-ExtraBold'),
+    url('/fonts/OpenSans/OpenSans-ExtraBold.woff') format('woff');
+}
+
+@font-face {
+  font-family: adlamDisplay;
+  font-style: normal;
+  font-weight: 400;
+  src:
+    local('ADLaMDisplay-Regular'),
+    url('/fonts/ADLaMDisplay-Regular.woff') format('woff');
+    url('/fonts/ADLaMDisplay-Regular.woff2') format('woff2');
+}
