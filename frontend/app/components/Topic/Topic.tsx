@@ -5,7 +5,11 @@ import stylesTypography from '@/styles/typography.module.css';
 import clsx from 'clsx';
 import styles from './Topic.module.css';
 
-const Topic: React.FC = ({ items }: string[]) => {
+interface TopicProps {
+    items: string[];
+}
+
+const Topic: React.FC<TopicProps> = ({ items }) => {
   const [search, setSearch] = useState('');
 
   const sortedArticles = useMemo(() => {
