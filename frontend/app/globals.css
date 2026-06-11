@@ -16,7 +16,14 @@ body {
   width: 100%;
   margin: 0 auto;
   position: relative;
+  overflow: hidden;
 }
+
+.wrapper {
+  transform: translate(50%, 50%);
+  height: 100vh;
+}
+
 @media (min-width: 992px) and (max-width: 1399px) {
   .container {
     max-width: 968px;

@@ -2,6 +2,7 @@
   font-size: var(--font-size-s);
   line-height: var(--line-height-s);
   font-weight: bold;
+  color: var(--primapy-color);
 }
 
 .title {

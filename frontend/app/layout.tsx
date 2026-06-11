@@ -5,7 +5,10 @@ import React from 'react';
 export const metadata: Metadata = {
   title: 'study site',
   description: '',
-  // favicon: ''
+  icons: {
+    icon: '/favicon.svg',
+    apple: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({
