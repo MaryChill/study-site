@@ -1,6 +1,6 @@
-import {articlesItem} from "@/types/types";
+import { articlesItem } from '@/types/types';
 
-const articles:articlesItem[] = [
+const articles: articlesItem[] = [
   {
     name: 'Transport',
     id: 'abd77864-fb28-4284-9818-cd2bf00b2e46',

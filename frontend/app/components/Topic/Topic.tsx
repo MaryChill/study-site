@@ -6,7 +6,7 @@ import clsx from 'clsx';
 import styles from './Topic.module.css';
 
 interface TopicProps {
-    items: string[];
+  items: string[];
 }
 
 const Topic: React.FC<TopicProps> = ({ items }) => {
