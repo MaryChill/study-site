@@ -1,6 +1,6 @@
-@import 'styles/reset.css';
-@import 'styles/fonts.css';
-@import 'styles/variables.css';
+@import 'shared/styles/reset.css';
+@import 'shared/styles/fonts.css';
+@import 'shared/styles/variables.css';
 
 body {
   background: var(--paper-color);

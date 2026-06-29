@@ -1,4 +1,4 @@
-import { articlesItem } from '@/types/types';
+import { articlesItem } from '@/shared/types/types';
 
 const articles: articlesItem[] = [
   {

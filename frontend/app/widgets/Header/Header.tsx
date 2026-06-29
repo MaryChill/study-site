@@ -1,5 +1,5 @@
 import React from 'react';
-import Nav from '@/components/Nav/Nav';
+import Nav from '@/features/Nav/Nav';
 import styles from './Header.module.css';
 
 const Header: React.FC = () => {

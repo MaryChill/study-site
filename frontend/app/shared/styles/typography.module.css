@@ -17,6 +17,7 @@
   line-height: var(--line-height-l);
   font-weight: bold;
   color: var(--paper-color);
+  padding-bottom: var(--xs-size);
 }
 .accentText {
   font-family: adlamDisplay;

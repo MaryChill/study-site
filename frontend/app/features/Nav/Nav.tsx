@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from './Nav.module.css';
-import stylesTypography from '@/styles/typography.module.css';
+import stylesTypography from '@/shared/styles/typography.module.css';
 
 const Nav: React.FC = () => {
   return (
@@ -19,7 +19,7 @@ const Nav: React.FC = () => {
       </Link>
       <ul className={styles.list}>
         <li className={styles.listItem}>
-          <Link className={stylesTypography.accentText} href="/about-me">
+          <Link className={stylesTypography.accentText} href="/about">
             About me
           </Link>
         </li>
@@ -32,8 +32,6 @@ const Nav: React.FC = () => {
             GitHub
           </Link>
         </li>
-        {/*<li></li>*/}
-        {/*<li></li>*/}
       </ul>
     </nav>
   );

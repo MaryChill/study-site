@@ -1,9 +1,9 @@
 'use client';
 import React from 'react';
-import articles from '@/utils/db';
-import { articlesItem } from '@/types/types';
+import articles from '@/shared/utils/db';
+import { articlesItem } from '@/shared/types/types';
 import styles from './Filter.module.css';
-import stylesTypography from '@/styles/typography.module.css';
+import stylesTypography from '@/shared/styles/typography.module.css';
 import clsx from 'clsx';
 
 interface FilterProps {

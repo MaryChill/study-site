@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import stylesTypography from '@/styles/typography.module.css';
+import stylesTypography from '@/shared/styles/typography.module.css';
 import styles from './Footer.module.css';
 
 const Footer: React.FC = () => {

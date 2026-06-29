@@ -1,9 +1,9 @@
 'use client';
 import React, { useState } from 'react';
-import Filter from '@/components/Filter/Filter';
-import Topic from '@/components/Topic/Topic';
+import Filter from '@/entities/Filter/Filter';
+import Topic from '@/entities/Topic/Topic';
 import styles from './Collection.module.css';
-import articles from '@/utils/db';
+import articles from '@/shared/utils/db';
 
 const Collection: React.FC = () => {
   const [item, setItem] = useState(articles[0]);

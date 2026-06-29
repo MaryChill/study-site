@@ -1,7 +1,7 @@
 'use client';
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
-import stylesTypography from '@/styles/typography.module.css';
+import stylesTypography from '@/shared/styles/typography.module.css';
 import clsx from 'clsx';
 import styles from './Topic.module.css';
 

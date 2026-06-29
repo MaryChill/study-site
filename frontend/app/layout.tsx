@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   title: 'study site',
   description: '',
   icons: {
-    icon: '/favicon.svg',
-    apple: '/favicon.svg',
+    icon: '/icons/favicon.svg',
+    apple: '/icons/favicon.svg',
   },
 };
 
