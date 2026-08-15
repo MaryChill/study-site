@@ -15,7 +15,7 @@ const Footer: React.FC = () => {
             height={56}
             alt="logo"
           />
-          <span className={stylesTypography.titleFooter}>study</span>
+          <span className={stylesTypography.titleMain}>study</span>
         </Link>
       </div>
     </footer>

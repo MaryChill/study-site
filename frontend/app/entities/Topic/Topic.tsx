@@ -27,7 +27,11 @@ const Topic: React.FC<TopicProps> = ({ items }) => {
       />
       <div className={styles.wrapper}>
         {sortedArticles.map((el) => (
-          <Link href={el.toLowerCase()} key={el} className={styles.topicItem}>
+          <Link
+            href={`topic/${el.toLowerCase()}`}
+            key={el}
+            className={styles.topicItem}
+          >
             <span className={clsx(stylesTypography.subtitle, styles.subtitle)}>
               {el}
             </span>

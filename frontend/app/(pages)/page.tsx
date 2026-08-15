@@ -1,5 +1,5 @@
 import Header from '@/widgets/Header/Header';
-import Collection from '@/features/Collection/Collection';
+import Collection from '@/entities/Collection/Collection';
 import Footer from '@/widgets/Footer/Footer';
 
 export default function Home() {
@@ -16,3 +16,4 @@ export default function Home() {
 //  fsd
 //  (pages)
 //  readme
+//  tests

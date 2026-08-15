@@ -3,10 +3,10 @@ import React, { useState } from 'react';
 import Filter from '@/entities/Filter/Filter';
 import Topic from '@/entities/Topic/Topic';
 import styles from './Collection.module.css';
-import articles from '@/shared/utils/db';
+import { topics } from '@/shared/utils/db';
 
 const Collection: React.FC = () => {
-  const [item, setItem] = useState(articles[0]);
+  const [item, setItem] = useState(topics[0]);
 
   return (
     <article>

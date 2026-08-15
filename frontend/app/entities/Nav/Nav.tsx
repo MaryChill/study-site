@@ -7,7 +7,7 @@ import stylesTypography from '@/shared/styles/typography.module.css';
 const Nav: React.FC = () => {
   return (
     <nav className={styles.nav}>
-      <Link href="/" className={styles.logo}>
+      <Link href="/frontend/public" className={styles.logo}>
         <Image
           src="/icons/logo.svg"
           alt="logo"

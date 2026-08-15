@@ -1,19 +1,19 @@
 'use client';
 import React from 'react';
-import articles from '@/shared/utils/db';
-import { articlesItem } from '@/shared/types/types';
+import { topics } from '@/shared/utils/db';
+import { topicsItem } from '@/shared/types/types';
 import styles from './Filter.module.css';
 import stylesTypography from '@/shared/styles/typography.module.css';
 import clsx from 'clsx';
 
 interface FilterProps {
-  activeItem: articlesItem;
-  setItem: React.Dispatch<React.SetStateAction<articlesItem>>;
+  activeItem: topicsItem;
+  setItem: React.Dispatch<React.SetStateAction<topicsItem>>;
 }
 const Filter: React.FC<FilterProps> = ({ setItem, activeItem }) => {
   return (
     <ul className={styles.filter}>
-      {articles.map((el) => (
+      {topics.map((el) => (
         <li key={el.id}>
           <button
             className={clsx(

@@ -1,0 +1,16 @@
+.square {
+    border: 2px solid var(--primapy-color);
+    border-radius: 15px;
+    padding: var(--s-size);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s-size);
+}

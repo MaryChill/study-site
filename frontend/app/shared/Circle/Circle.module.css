@@ -1,0 +1,9 @@
+.circle {
+    border: 2px solid var(--primapy-color);
+    border-radius: 50%;
+    padding: var(--s-size);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}

@@ -2,6 +2,9 @@
   background-color: var(--primapy-color);
   padding-block: var(--m-size);
 
+  a {
+    color: var(--paper-color);
+  }
 }
 
 .logo {

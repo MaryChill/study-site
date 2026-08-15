@@ -1,0 +1,14 @@
+.tasksPull {
+    padding: var(--m-size);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: var(--primapy-color);
+    border-radius: 15px;
+
+    * {
+        color: var(--paper-color);
+        border-color: var(--paper-color);
+        background-color: var(--primapy-color);
+    }
+}

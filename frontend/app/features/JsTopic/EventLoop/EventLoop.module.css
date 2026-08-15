@@ -1,0 +1,14 @@
+.list {
+    list-style-position: inside;
+    list-style-type: upper-roman;
+    li::marker {
+        font-weight: bold;
+    }
+
+    ul {
+        padding-left: var(--m-size);
+        list-style-position: inside;
+        list-style-type: circle;
+    }
+}
+

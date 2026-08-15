@@ -1,0 +1,11 @@
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--l-size);
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: var(--m-size);
+}

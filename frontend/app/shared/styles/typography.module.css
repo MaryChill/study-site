@@ -11,20 +11,28 @@
   line-height: var(--line-height-m);
   font-weight: bold;
 }
-.titleFooter {
+.titleMain {
   font-family: adlamDisplay;
   font-size: var(--font-size-l);
   line-height: var(--line-height-l);
   font-weight: bold;
-  color: var(--paper-color);
   padding-bottom: var(--xs-size);
 }
+
 .accentText {
-  font-family: adlamDisplay;
+  /*font-family: adlamDisplay;*/
   font-size: var(--font-size-s);
   line-height: var(--line-height-s);
   font-weight: normal;
   color: var(--primapy-color);
+}
+
+.secondaryText {
+  font-family: adlamDisplay;
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-xs);
+  font-weight: normal;
+  color: var(--secondary-color);
 }
 
 .input {
